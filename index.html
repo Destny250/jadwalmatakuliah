@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Kuliah - Semester 2</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="digital-clock">
+                    <i class="fas fa-clock"></i>
+                    <span id="clock">00:00:00</span>
+                </div>
+                <h1>Muhammad Imam Al Ma'ruf – Jadwal Kuliah Semester 2</h1>
+                <div class="header-controls">
+                    <button id="theme-toggle" class="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="controls">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Cari mata kuliah, dosen, atau ruangan...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="export-buttons">
+                    <button id="export-pdf" class="export-btn">
+                        <i class="fas fa-file-pdf"></i> PDF
+                    </button>
+                    <button id="export-excel" class="export-btn">
+                        <i class="fas fa-file-excel"></i> Excel
+                    </button>
+                </div>
+            </div>
+
+            <div class="tabs">
+                <button class="tab-button active" data-day="senin">Senin</button>
+                <button class="tab-button" data-day="selasa">Selasa</button>
+                <button class="tab-button" data-day="rabu">Rabu</button>
+                <button class="tab-button" data-day="kamis">Kamis</button>
+            </div>
+
+            <div class="tab-content">
+                <div class="tab-pane active" id="senin">
+                    <div class="table-responsive">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Jam Ke</th>
+                                    <th>Waktu</th>
+                                    <th>Mata Kuliah</th>
+                                    <th>Dosen</th>
+                                    <th>Ruang</th>
+                                    <th>Sesi</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>07.30 - 08.20</td>
+                                    <td>Analisis dan Perancangan Sistem Informasi</td>
+                                    <td>Riyang Gumelta,S.Kom.,M.Kom</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Pagi</td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>08.20 - 09.10</td>
+                                    <td>Analisis dan Perancangan Sistem Informasi</td>
+                                    <td>Riyang Gumelta,S.Kom.,M.Kom</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Pagi</td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>09.10 - 10.00</td>
+                                    <td>Analisis dan Perancangan Sistem Informasi</td>
+                                    <td>Riyang Gumelta,S.Kom.,M.Kom</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Pagi</td>
+                                </tr>
+                                <tr>
+                                    <td>7</td>
+                                    <td>13.10 - 14.00</td>
+                                    <td>Jaringan Komputer (Teori)</td>
+                                    <td>Ardi Syawaldipa,S.Pd.,M.Kom, M. Ibrahim Nasution,S.Pd.,M.Kom</td>
+                                    <td>Labor Jaringan</td>
+                                    <td>Siang</td>
+                                </tr>
+                                <tr>
+                                    <td>8</td>
+                                    <td>14.00 - 14.50</td>
+                                    <td>Jaringan Komputer (Teori)</td>
+                                    <td>Ardi Syawaldipa,S.Pd.,M.Kom, M. Ibrahim Nasution,S.Pd.,M.Kom</td>
+                                    <td>Labor Jaringan</td>
+                                    <td>Siang</td>
+                                </tr>
+                                <tr>
+                                    <td>9</td>
+                                    <td>14.50 - 15.40</td>
+                                    <td>Jaringan Komputer</td>
+                                    <td>Ardi Syawaldipa,S.Pd.,M.Kom, M. Ibrahim Nasution,S.Pd.,M.Kom</td>
+                                    <td>Labor Jaringan</td>
+                                    <td>Siang</td>
+                                </tr>
+                                <tr>
+                                    <td>10</td>
+                                    <td>15.40 - 16.30</td>
+                                    <td>Jaringan Komputer</td>
+                                    <td>Ardi Syawaldipa,S.Pd.,M.Kom, M. Ibrahim Nasution,S.Pd.,M.Kom</td>
+                                    <td>Labor Jaringan</td>
+                                    <td>Siang</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="tab-pane" id="selasa">
+                    <div class="table-responsive">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Jam Ke</th>
+                                    <th>Waktu</th>
+                                    <th>Mata Kuliah</th>
+                                    <th>Dosen</th>
+                                    <th>Ruang</th>
+                                    <th>Sesi</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>4</td>
+                                    <td>10.00 - 10.50</td>
+                                    <td>Web Dinamis</td>
+                                    <td>Riyang Gumelta,S.Kom.,M.Kom</td>
+                                    <td>Labor Jaringan</td>
+                                    <td>Pagi</td>
+                                </tr>
+                                <tr>
+                                    <td>5</td>
+                                    <td>10.50 - 11.40</td>
+                                    <td>Web Dinamis</td>
+                                    <td>Riyang Gumelta,S.Kom.,M.Kom</td>
+                                    <td>Labor Jaringan</td>
+                                    <td>Pagi</td>
+                                </tr>
+                                <tr>
+                                    <td>6</td>
+                                    <td>11.40 - 12.30</td>
+                                    <td>Web Dinamis</td>
+                                    <td>Riyang Gumelta,S.Kom.,M.Kom</td>
+                                    <td>Labor Jaringan</td>
+                                    <td>Pagi</td>
+                                </tr>
+                                <tr>
+                                    <td>8</td>
+                                    <td>14.00 - 14.50</td>
+                                    <td>Kewarganegaraan</td>
+                                    <td>Ikhsan Yusda</td>
+                                    <td>Ruang Serbaguna</td>
+                                    <td>Siang</td>
+                                </tr>
+                                <tr>
+                                    <td>9</td>
+                                    <td>14.50 - 15.40</td>
+                                    <td>Kewarganegaraan</td>
+                                    <td>Ikhsan Yusda</td>
+                                    <td>Ruang Serbaguna</td>
+                                    <td>Siang</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="tab-pane" id="rabu">
+                    <div class="table-responsive">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Jam Ke</th>
+                                    <th>Waktu</th>
+                                    <th>Mata Kuliah</th>
+                                    <th>Dosen</th>
+                                    <th>Ruang</th>
+                                    <th>Sesi</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>7</td>
+                                    <td>13.10 - 14.00</td>
+                                    <td>Pemrograman Mobile (T)</td>
+                                    <td>Ulia Ulfa,S.Kom.,M.Kom, Nadila C Putri</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Siang</td>
+                                </tr>
+                                <tr>
+                                    <td>8</td>
+                                    <td>14.00 - 14.50</td>
+                                    <td>Pemrograman Mobile (T)</td>
+                                    <td>Ulia Ulfa,S.Kom.,M.Kom, Nadila C Putri</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Siang</td>
+                                </tr>
+                                <tr>
+                                    <td>9</td>
+                                    <td>14.50 - 15.40</td>
+                                    <td>Pemrograman Mobile (P)</td>
+                                    <td>Ulia Ulfa,S.Kom.,M.Kom, Nadila C Putri</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Siang</td>
+                                </tr>
+                                <tr>
+                                    <td>10</td>
+                                    <td>15.40 - 16.30</td>
+                                    <td>Pemrograman Mobile (P)</td>
+                                    <td>Ulia Ulfa,S.Kom.,M.Kom, Nadila C Putri</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Siang</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="tab-pane" id="kamis">
+                    <div class="table-responsive">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Jam Ke</th>
+                                    <th>Waktu</th>
+                                    <th>Mata Kuliah</th>
+                                    <th>Dosen</th>
+                                    <th>Ruang</th>
+                                    <th>Sesi</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>07.30 - 08.20</td>
+                                    <td>Desain Antar Muka (T)</td>
+                                    <td>Widya Wahyuni,S.Pd.,M.Kom, Nusrito Marawa</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Pagi</td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>08.20 - 09.10</td>
+                                    <td>Desain Antar Muka (T)</td>
+                                    <td>Widya Wahyuni,S.Pd.,M.Kom, Nusrito Marawa</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Pagi</td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>09.10 - 10.00</td>
+                                    <td>Desain Antar Muka (T)</td>
+                                    <td>Widya Wahyuni,S.Pd.,M.Kom, Nusrito Marawa</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Pagi</td>
+                                </tr>
+                                <tr>
+                                    <td>5</td>
+                                    <td>10.50 - 11.40</td>
+                                    <td>Bahasa Inggris Profesi</td>
+                                    <td>Yona</td>
+                                    <td>Ruang Serbaguna</td>
+                                    <td>Pagi</td>
+                                </tr>
+                                <tr>
+                                    <td>6</td>
+                                    <td>11.40 - 12.30</td>
+                                    <td>Bahasa Inggris Profesi</td>
+                                    <td>Yona</td>
+                                    <td>Ruang Serbaguna</td>
+                                    <td>Pagi</td>
+                                </tr>
+                                <tr>
+                                    <td>7</td>
+                                    <td>13.10 - 14.00</td>
+                                    <td>Interaksi Manusia dan Komputer (T)</td>
+                                    <td>Widya Wahyuni,S.Pd.,M.Kom, Nusrito Marawa</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Siang</td>
+                                </tr>
+                                <tr>
+                                    <td>8</td>
+                                    <td>14.00 - 14.50</td>
+                                    <td>Interaksi Manusia dan Komputer (T)</td>
+                                    <td>Widya Wahyuni,S.Pd.,M.Kom, Nusrito Marawa</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Siang</td>
+                                </tr>
+                                <tr>
+                                    <td>9</td>
+                                    <td>14.50 - 15.40</td>
+                                    <td>Interaksi Manusia dan Komputer (P)</td>
+                                    <td>Widya Wahyuni,S.Pd.,M.Kom, Nusrito Marawa</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Siang</td>
+                                </tr>
+                                <tr>
+                                    <td>10</td>
+                                    <td>15.40 - 16.30</td>
+                                    <td>Interaksi Manusia dan Komputer (P)</td>
+                                    <td>Widya Wahyuni,S.Pd.,M.Kom, Nusrito Marawa</td>
+                                    <td>Labor Multimedia</td>
+                                    <td>Siang</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="next-class">
+                <h3>Kuliah Berikutnya</h3>
+                <div id="next-class-info">Tidak ada jadwal kuliah berikutnya</div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Politeknik Negeri Padang | Sistem Informasi</p>
+        </footer>
+    </div>
+
+    <audio id="alarm-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-alarm-digital-clock-beep-989.mp3" preload="auto"></audio>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
